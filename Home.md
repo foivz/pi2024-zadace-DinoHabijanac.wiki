@@ -71,37 +71,74 @@ Ne postoje predviđeni dodatni aspekti problemske domene i budućeg softvera.
 
 ## 3. Funkcionalni zahtjevi
 
-Identifikator|FZ-1
-------|------
-Zahtjev| Sustav će omogućiti autentifikaciju ovlaštenim osobama.
-Obrazloženje| Varabus sadrži podatke o autobusima, autobusnim linijama, stanicama i ostalima za koje bi bilo poželjno da ih mogu mijenjati samo ovlaštene osobe, to jest zaposlenici i vlasnici.
-Način provjere| Zaposlenici unose podatke za autentifikaciju u sustav te ako su oni ispravni, autentifikacija je uspješna te se mogu odvijati dodatne funkcionalnosti u sustavu.
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
+| Identifikator | FZ-1                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti autentifikaciju ovlaštenim osobama.                                        |
+| Obrazloženje  | Varabus sadrži podatke o autobusima, autobusnim linijama, stanicama i ostalima za koje bi bilo |
+|               | poželjno da ih mogu mijenjati samo ovlaštene osobe, to jest zaposlenici i vlasnici.            |
+| Način provjere | Zaposlenici unose podatke za autentifikaciju u sustav te ako su oni ispravni, autentifikacija  |
+|               | je uspješna te se mogu odvijati dodatne funkcionalnosti u sustavu.                             |
+| Prioritet     | 1                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
 
-Identifikator|FZ-2
-------|------
-Zahtjev| Sustav će omogućiti unos podataka ovlaštenim osobama
-Obrazloženje| Ovlaštene osobe nakon autentifikacije moraju moći unositi podatke o autobusima, autobusnim linijama i stanicama.
-Način provjere| Uneseni podaci su trajno pohranjeni i vidljivi u sustavu.
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
+| Identifikator | FZ-2                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti unos podataka ovlaštenim osobama.                                          |
+| Obrazloženje  | Ovlaštene osobe nakon autentifikacije moraju moći unositi podatke o autobusima, autobusnim    |
+|               | linijama i stanicama.                                                                          |
+| Način provjere | Uneseni podaci su trajno pohranjeni i vidljivi u sustavu.                                      |
+| Prioritet     | 1                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
 
-Identifikator|FZ-3
-------|------
-Zahtjev| Sustav će omogućiti izmjenu podataka ovlaštenim osobama
-Obrazloženje| U slučaju krivo unešenih podataka ovlaštenih osoba ili zbog iznenadnih promjena okolnosti, potrebno je moći uređivati podatke u svakom trenutku.
-Način provjere| Unesene promjene su trajno pohranjene i vidljive u sustavu.
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
+| Identifikator | FZ-3                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti izmjenu podataka ovlaštenim osobama.                                        |
+| Obrazloženje  | U slučaju krivo unešenih podataka ovlaštenih osoba ili zbog iznenadnih promjena okolnosti,     |
+|               | potrebno je moći uređivati podatke u svakom trenutku.                                           |
+| Način provjere | Unesene promjene su trajno pohranjene i vidljive u sustavu.                                     |
+| Prioritet     | 1                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
 
-Identifikator|FZ-4
-------|------
-Zahtjev| Sustav će omogućiti izradu izvještaja o linijama i voznom redu.
-Obrazloženje| Na sastancima se često raspravlja o linijama i voznom redu pa će opcija izrade izvještaja dobro koristiti zaposlenicima i vlasnicima.
-Način provjere| U izvještaju trebaju biti prikazane sve informacije o linijama i voznom redu da bi on bio ispravan.
-Prioritet [1-5]|4
-Izvor/Porijeklo| Vlasnici autobusnih linija
+| Identifikator | FZ-4                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti izradu izvještaja o linijama i voznom redu.                                 |
+| Obrazloženje  | Na sastancima se često raspravlja o linijama i voznom redu pa će opcija izrade izvještaja      |
+|               | dobro koristiti zaposlenicima i vlasnicima.                                                    |
+| Način provjere | U izvještaju trebaju biti prikazane sve informacije o linijama i voznom redu da bi on bio      |
+|               | ispravan.                                                                                      |
+| Prioritet     | 4                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
+
+| Identifikator | FZ-5                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti prikaz voznog reda za linije koje prolaze kroz stanicu.                    |
+| Obrazloženje  | Putnici će moći vidjeti kada mogu očekivati dolazak određene linije. Ovo je korisno jer       |
+|               | putnici mogu planirati svoje putovanje unaprijed i odabrati odgovarajuću liniju na temelju     |
+|               | vremena polaska.                                                                              |
+| Način provjere | Prikaz treba u cijelosti sadržavati točne podatke o voznom redu za određenu stanicu u         |
+|               | aplikaciji.                                                                                    |
+| Prioritet     | 2                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
+
+| Identifikator | FZ-6                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti prikaz posljednje stanice autobusa.                                        |
+| Obrazloženje  | Prikaz posljednje stanice svakog autobusa omogućit će putnicima da se lakše mogu pripremiti za |
+|               | izlazak i planirati polazak na pojedinoj stanici.                                               |
+| Način provjere | Odabir na autobusnu liniju u aplikaciji treba s točnošću sadržavati informaciju o posljednjoj  |
+|               | voznoj stanici.                                                                                |
+| Prioritet     | 2                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
+
+| Identifikator | FZ-7                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti prikaz stanica kroz koje autobus prolazi.                                  |
+| Obrazloženje  | Prikaz svih stanica kroz koje je autobus prošao i kroz koje autobus mora proći kako bi došao  |
+|               | do željene stanice putnika dodatno će olakšati putnicima pripremu za izlazak.                  |
+| Način provjere | Prikaz treba u cijelosti i s točnošću sadržavati sve stanice kroz koje je pojedini autobus    |
+|               | prošao i prolazi odabirom u aplikaciji.                                                        |
+| Prioritet     | 3                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
 
 | Identifikator | FZ-8                                                                                           |
 |---------------|------------------------------------------------------------------------------------------------|
