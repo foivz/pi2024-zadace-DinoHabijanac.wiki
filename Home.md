@@ -71,85 +71,39 @@ Ne postoje predviđeni dodatni aspekti problemske domene i budućeg softvera.
 
 ## 3. Funkcionalni zahtjevi
 
-Identifikator|FZ-
+Identifikator|FZ-1
 ------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
+Zahtjev| Sustav će omogućiti autentifikaciju ovlaštenim osobama.
+Obrazloženje| Varabus sadrži podatke o autobusima, autobusnim linijama, stanicama i ostalima za koje bi bilo poželjno da ih mogu mijenjati samo ovlaštene osobe, to jest zaposlenici i vlasnici.
+Način provjere| Zaposlenici unose podatke za autentifikaciju u sustav te ako su oni ispravni, autentifikacija je uspješna te se mogu odvijati dodatne funkcionalnosti u sustavu.
 Prioritet [1-5]|1
 Izvor/Porijeklo| Vlasnici autobusnih linija
 
-Identifikator|FZ-
+Identifikator|FZ-2
 ------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
+Zahtjev| Sustav će omogućiti unos podataka ovlaštenim osobama
+Obrazloženje| Ovlaštene osobe nakon autentifikacije moraju moći unositi podatke o autobusima, autobusnim linijama i stanicama.
+Način provjere| Uneseni podaci su trajno pohranjeni i vidljivi u sustavu.
 Prioritet [1-5]|1
 Izvor/Porijeklo| Vlasnici autobusnih linija
 
-Identifikator|FZ-
+Identifikator|FZ-3
 ------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
+Zahtjev| Sustav će omogućiti izmjenu podataka ovlaštenim osobama
+Obrazloženje| U slučaju krivo unešenih podataka ovlaštenih osoba ili zbog iznenadnih promjena okolnosti, potrebno je moći uređivati podatke u svakom trenutku.
+Način provjere| Unesene promjene su trajno pohranjene i vidljive u sustavu.
 Prioritet [1-5]|1
 Izvor/Porijeklo| Vlasnici autobusnih linija
 
-Identifikator|FZ-
+Identifikator|FZ-4
 ------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
+Zahtjev| Sustav će omogućiti izradu izvještaja o linijama i voznom redu.
+Obrazloženje| Na sastancima se često raspravlja o linijama i voznom redu pa će opcija izrade izvještaja dobro koristiti zaposlenicima i vlasnicima.
+Način provjere| U izvještaju trebaju biti prikazane sve informacije o linijama i voznom redu da bi on bio ispravan.
+Prioritet [1-5]|4
 Izvor/Porijeklo| Vlasnici autobusnih linija
 
-Identifikator|FZ-
-------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
-
-Identifikator|FZ-
-------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
-
-Identifikator|FZ-
-------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
-
-Identifikator|FZ-
-------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
-
-Identifikator|FZ-
-------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
-
-Identifikator|FZ-
-------|------
-Zahtjev| Sustav će omogućiti
-Obrazloženje| 
-Način provjere|
-Prioritet [1-5]|1
-Izvor/Porijeklo| Vlasnici autobusnih linija
+ČDWŠADŠWA
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
