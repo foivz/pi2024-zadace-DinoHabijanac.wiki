@@ -103,7 +103,45 @@ Način provjere| U izvještaju trebaju biti prikazane sve informacije o linijama
 Prioritet [1-5]|4
 Izvor/Porijeklo| Vlasnici autobusnih linija
 
-ČDWŠADŠWA
+| Identifikator | FZ-8                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti izračun vremena potrebnog da bi autobus stigao na stanicu.                 |
+| Obrazloženje  | Putnicima je važno znati kada će autobus stići na odredišnu stanicu kako bi planirali svoje   |
+|               | putovanje.                                                                                    |
+| Način provjere | Provjeriti funkcionalnost izračuna vremena dolaska autobusa na odabranu stanicu na temelju    |
+|               | aktualnih informacija o voznim redovima.                                                      |
+| Prioritet     | 3                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
+
+| Identifikator | FZ-9                                                                                           |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti rezervaciju karte na temelju odabranih stanica i izračun cijene.           |
+| Obrazloženje  | Putnicima olakšava planiranje putovanja omogućujući im rezervaciju karte i izračun cijene      |
+|               | unaprijed.                                                                                    |
+| Način provjere | Provjeriti mogućnost odabira polazišne i odredišne stanice te izračun cijene karte na temelju |
+|               | te informacije.                                                                               |
+| Prioritet     | 2                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
+
+| Identifikator | FZ-10                                                                                          |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti online plaćanje karte.                                                    |
+| Obrazloženje  | Omogućuje putnicima brzo i praktično plaćanje karata bez potrebe za fizičkim dolaskom na       |
+|               | prodajno mjesto.                                                                              |
+| Način provjere | Provjeriti funkcionalnost online plaćanja karte putem sigurnog plaćanja putem interneta.      |
+| Prioritet     | 3                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija                                                                   |
+
+| Identifikator | FZ-11                                                                                          |
+|---------------|------------------------------------------------------------------------------------------------|
+| Zahtjev       | Sustav će omogućiti prikaz statističkih podataka autobusnih linija.                             |
+| Obrazloženje  | Omogućuje zaposlenicima i vlasnicima statistiku o kašnjenju autobusa, prosječnom broju         |
+|               | putnika, frekvenciji vožnje i ostalim bitnim informacijama koje im mogu koristiti za daljnju   |
+|               | optimizaciju poslovanja.                                                                       |
+| Način provjere | Provjera funkcionalnosti statističkih podataka o autobusnim linijama putem grafičkih prikaza  |
+|               | i tablica na aplikaciji.                                                                      |
+| Prioritet     | 4                                                                                              |
+| Izvor/Porijeklo | Vlasnici autobusnih linija  
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
