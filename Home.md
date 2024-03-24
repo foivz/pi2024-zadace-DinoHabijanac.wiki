@@ -229,29 +229,43 @@ Svi potrebni nefunkcionalni zahtjevi su prethodno navedeni.
 
 5.1. Skica - Početno sučelje
 
+
+
 ![Skica - Vozni red](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(2).png)
 
 5.2. Skica - Vozni red
+
+
 
 ![Skica - Popis stanica](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(3).png)
 
 5.3. Skica - Popis stanica
 
+
+
 ![Skica - Vrijeme dolaska idućeg autobusa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(4).png)
 
 5.4. Skica - Vrijeme dolaska idućeg autobusa
+
+
 
 ![Skica - Rezervacija karte](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(5).png)
 
 5.5. Skica - Rezervacija karte
 
+
+
 ![Skica - Pomoćni priručnik](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(6).png)
 
 5.6. Skica - Pomoćni priručnik
 
+
+
 ![Skica - Prijava zaposlenika](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(7).png)
 
 5.7. Skica - Prijava zaposlenika
+
+
 
 ![Skica - Mogućnosti zaposlenika](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(8).png)
 
