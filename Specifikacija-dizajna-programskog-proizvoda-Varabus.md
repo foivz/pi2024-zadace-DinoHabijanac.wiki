@@ -33,6 +33,11 @@ Standardni proces  | (1) Ovlaštena osoba odabire unos i izmjenu podataka.<br/>(
 Alternativni procesi | (1-7) Kao i standardni proces.<br/>(9') Sustav ne pohranjuje podatke.<br/>(10') Sustav vraća poruku pogreške sustava.<br/>(11) Kao i standardni proces.
 
 #### 2.2.2. Skice ekrana uključenih - Unos i izmjena podataka o autobusnim linijama
+![Skica1](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(7).png)
+![Skica2](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(8).png)
+![Skica3](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio.drawio11.png)
+![Skica4](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio.drawio12.png)
+![Skica5](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio.drawio13.png)
 
 #### 2.2.3. Dijagram slijeda - Unos i izmjena podataka o autobusnim linijama
 ![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosSD.png)
@@ -71,6 +76,8 @@ Standardni proces  | (1) Korisnik odabire rezervaciju karte.<br/>(2) Sustav prik
 Alternativni procesi | (1-7) Kao i standardni proces.<br/>(8') Sustav vraća poruku pogreške o neuspjeloj transakciji i vraća korisnika na početnu formu za rezervaciju karte. 
 
 #### 2.3.2. Skice ekrana uključenih - Rezervacija i plaćanje karte
+![Skica6](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio%20(5).png)
+![Skica7](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/VARABUSdrawio.drawio10.png)
 
 #### 2.3.3. Dijagram slijeda - Rezervacija i plaćanje karte
 ![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaSD.png)
