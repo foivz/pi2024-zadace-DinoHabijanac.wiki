@@ -13,8 +13,10 @@ Datum: 21/4/2024
 
 ## 2.1. Opis slučajeva korištenja
 ![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/usecaseVarabus.png)
+
 1.Dijagram slučajeva korištenja
-<br/>Dijagram slučaja korištenja sastoji se od prioritetnih korisničkih zahtjeva. Veza `<<include>>` nalazi se između "Unosa podataka o linijama i stanicama" i "Prijava u sustav" jer da bi se mogli unositi podaci korisnik mora biti prijavljen u sustav. Ista stvar vrijedi za "Uređivanje podataka o linijama i stanicama".
+
+Dijagram slučaja korištenja sastoji se od prioritetnih korisničkih zahtjeva. Veza `<<include>>` nalazi se između "Unosa podataka o linijama i stanicama" i "Prijava u sustav" jer da bi se mogli unositi podaci korisnik mora biti prijavljen u sustav. Ista stvar vrijedi za "Uređivanje podataka o linijama i stanicama".
 
 ### 2.2. Specifikacija slučaja korištenja - Unos i izmjena podataka o autobusnim linijama
 #### 2.2.1. Detaljna specifikacija - Unos i izmjena podataka o autobusnim linijama
@@ -34,19 +36,25 @@ Alternativni procesi | (1-7) Kao i standardni proces.<br/>(9') Sustav ne pohranj
 
 #### 2.2.3. Dijagram slijeda - Unos i izmjena podataka o autobusnim linijama
 ![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosSD.png)
+
 3. Dijagram slijeda
-<br/>U dijagramu slijeda LoginForm predstavlja sustav jer direktno komunicira s vlasnikom. Repozitorij možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja. Baza predstavlja bazu podataka u koju unosimo i mijenjamo željene podatke.
+
+U dijagramu slijeda LoginForm predstavlja sustav jer direktno komunicira s vlasnikom. Repozitorij možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja. Baza predstavlja bazu podataka u koju unosimo i mijenjamo željene podatke.
 Interakcija započinje tako što Vlasnik odabere formu za unos i izmjenu podataka kako bi unosio nove ili mjenjao postojeće podatke. LoginForm prenosi podatke do Repozitorija koji provjerava ispravnost podataka te uspostavlja vezu s Bazom u koju se oni unose u slučaju ispravnosti podataka. Tada se šalje poruka o uspješnom unosu podataka, a u suprotnom se podaci neće unijeti i stići će poruka za neuspješan unos.
 
 #### 2.2.4. Dijagram aktivnosti - Unos i izmjena podataka o autobusnim linijama
 ![Dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosAD.png)
+
 4. Dijagram aktivnosti
-<br/>U dijagramu aktivnosti uključena su dva sudionika: vlasnik/zaposlenik i sam sustav Varabusa. Okidač slučaja korištenja je vlasnik koji otvara formu za unos podataka i unosi odgovarajuće podatke o autobusnim linijama i stanicama. Sustav preuzima unesene podatke i provjerava njihovu ispravnost. Aktivnost provjere ispravnosti odvija se tako da se dohvaća i ispituje svaki unešeni podatak, a u slučaju da je samo jedan podatak neispravan, sustav će označiti da je unos neispravan i aktivnost će završiti. Inače ako su svi podaci ispravni unos je također ispravan i tu aktivnost završava. Ako je pri završetku aktivnosti ustanovljeno da je unos neispravan sustav će prikazati poruku o neuspješnoj pohrani podataka, a u suprotnom će ih pohraniti i poslati poruku da je pohrana bila uspješna.
+
+U dijagramu aktivnosti uključena su dva sudionika: vlasnik/zaposlenik i sam sustav Varabusa. Okidač slučaja korištenja je vlasnik koji otvara formu za unos podataka i unosi odgovarajuće podatke o autobusnim linijama i stanicama. Sustav preuzima unesene podatke i provjerava njihovu ispravnost. Aktivnost provjere ispravnosti odvija se tako da se dohvaća i ispituje svaki unešeni podatak, a u slučaju da je samo jedan podatak neispravan, sustav će označiti da je unos neispravan i aktivnost će završiti. Inače ako su svi podaci ispravni unos je također ispravan i tu aktivnost završava. Ako je pri završetku aktivnosti ustanovljeno da je unos neispravan sustav će prikazati poruku o neuspješnoj pohrani podataka, a u suprotnom će ih pohraniti i poslati poruku da je pohrana bila uspješna.
 
 #### 2.2.5. Dijagram klasa - Unos i izmjena podataka o autobusnim linijama
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosCD.png)
+
 5. Dijagram klasa
-<br/>Dijagram klasa sastoji se od 6 klasa. Klasa Osoba je generalizacija klase Vlasnik. Između klase Vlasnik i FormaUnos i klasa Repozitorij i FormaUnos imamo vezu agregacije jer se između njih samo dohvaćaju podaci, a između klasa Stanica i Repozitorij te VozniRed i Repozitorij imamo vezu kompozicije jer se u klasi Repozitorij stvaraju instance objekta klasa VozniRed i Stanica.
+
+Dijagram klasa sastoji se od 6 klasa. Klasa Osoba je generalizacija klase Vlasnik. Između klase Vlasnik i FormaUnos i klasa Repozitorij i FormaUnos imamo vezu agregacije jer se između njih samo dohvaćaju podaci, a između klasa Stanica i Repozitorij te VozniRed i Repozitorij imamo vezu kompozicije jer se u klasi Repozitorij stvaraju instance objekta klasa VozniRed i Stanica.
 
 ### 3.1. Specifikacija slučaja korištenja - Rezervacija i plaćanje karte
 #### 3.3.1. Detaljna specifikacija - Rezervacija i plaćanje karte
@@ -66,25 +74,34 @@ Alternativni procesi | (1-7) Kao i standardni proces.<br/>(8') Sustav vraća por
 
 #### 2.3.3. Dijagram slijeda - Rezervacija i plaćanje karte
 ![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaSD.png)
+
 7. Dijagram slijeda
-<br/>U dijagramu slijeda LoginForm predstavlja sustav jer direktno komunicira s korisnikom. Repozitorij možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja. Baza predstavlja bazu podataka u koju unosimo i mijenjamo željene podatke.
+
+U dijagramu slijeda LoginForm predstavlja sustav jer direktno komunicira s korisnikom. Repozitorij možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja. Baza predstavlja bazu podataka u koju unosimo i mijenjamo željene podatke.
 Interakcija započinje tako što korisnik odabere rezervaciju karata u aplikaciji povodom čega će sustav korisniku prikazati formu za odabir polazišta i odredišta. Nakon što su podaci izabrani, LoginForm prenosi podatke do Repozitorija koji će izračunati cijenu karte. Zatim korisnik odabire gumb za plaćanje karte te unosi podatke: svoj e-mail i podatke s kartice. LoginForm prenosi podatke do Repozitorija koji uspostavlja vezu s Bazom i provodi transakciju. U slučaju uspješne transakcije vraćena je poruka o uspješnoj transakciji i karta je poslana na mail korisnika, a u suprotnom se javlja poruka greške sustava.
 
 #### 2.3.4. Dijagram aktivnosti - Rezervacija i plaćanje karte
 ![Dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaAD.png)
+
 8. Dijagram aktivnosti
-<br/>U dijagramu aktivnosti uključena su dva sudionika: korisnik i sam sustav Varabusa. Okidač slučaja korištenja je korisnik koji otvara rezervaciju karte i odabire polazište i odredište. Sustav izračunava cijenu karte, korisnik nastavlja do plaćanja te unosi odgovarajuće podatke s kartice nakon što mu je sustav prikazao formu. Slijedi obrada transakcije poslije koje sustav zavisno do ishoda transakcije šalje poruku o uspješnosti ili neuspješnosti transakcije. Ukoliko je uspješna karta je poslana na mail korisnika.
+
+U dijagramu aktivnosti uključena su dva sudionika: korisnik i sam sustav Varabusa. Okidač slučaja korištenja je korisnik koji otvara rezervaciju karte i odabire polazište i odredište. Sustav izračunava cijenu karte, korisnik nastavlja do plaćanja te unosi odgovarajuće podatke s kartice nakon što mu je sustav prikazao formu. Slijedi obrada transakcije poslije koje sustav zavisno do ishoda transakcije šalje poruku o uspješnosti ili neuspješnosti transakcije. Ukoliko je uspješna karta je poslana na mail korisnika.
 
 #### 2.3.5. Dijagram klasa - Rezervacija i plaćanje karte
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaCD.png)
+
 9. Dijagram klasa
-<br/>Dijagram klasa sastoji se od 6 klasa. Klasa Osoba je generalizacija klase Korisnik. Između klase Korisnik i FormaRezervacija i klasa Transakcija i FormaRezervacija imamo vezu agregacije jer se između njih samo dohvaćaju podaci, a između klasa Stanica i Transakcija te VozniRed i Transakcija imamo vezu kompozicije jer se u klasi Transakcija stvaraju instance objekta klasa VozniRed i Stanica.
+
+Dijagram klasa sastoji se od 6 klasa. Klasa Osoba je generalizacija klase Korisnik. Između klase Korisnik i FormaRezervacija i klasa Transakcija i FormaRezervacija imamo vezu agregacije jer se između njih samo dohvaćaju podaci, a između klasa Stanica i Transakcija te VozniRed i Transakcija imamo vezu kompozicije jer se u klasi Transakcija stvaraju instance objekta klasa VozniRed i Stanica.
 
 ### 2.4. Kompletan dijagram klasa
 ![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/KompletCD.png)
+
 10. Kompletan dijagram klasa
 
 ### 2.5. Kompletan model podataka (ERA dijagram)
 ![Kompletan model podataka](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/ERD.png)
+
 11. Kompletan model podataka
-<br/>U kompletnom modelu podataka imamo pet jakih entiteta. Jedan Vlasnik može imati jednu ili više Formu Unosa, kao što i jedan Korisnik može imati jednu ili više Formi Rezervacije.
+
+U kompletnom modelu podataka imamo pet jakih entiteta. Jedan Vlasnik može imati jednu ili više Formu Unosa, kao što i jedan Korisnik može imati jednu ili više Formi Rezervacije.
