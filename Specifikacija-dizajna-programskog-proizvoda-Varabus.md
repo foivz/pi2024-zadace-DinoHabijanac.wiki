@@ -25,4 +25,39 @@ Stanje nakon uspješnog izvršavanja | Podaci su uspješno pohranjeni i vidljivi
 Iznimke | Unos podataka o postojećoj stanici.                                                                  
 Stanje nakon iznimke | Podaci nisu pohranjeni i javlja se poruka pogreške sustava.                                          
 Standardni proces  | (1) Ovlaštena osoba odabire unos i izmjenu podataka.<br/>(2) Sustav prikazuje početnu formu za unos podataka.<br/>(3) Ovlaštena osoba pretražuje formu koja joj je potrebna.<br/>(4) Sustav prikazuje forme kako ih ovlaštena osoba pretražuje.<br/>(5) Ovlaštena osoba unosi podatke u odabranu formu.<br/>(6) Sustav dohvaća unesene podatke.<br/>(7) Ovlaštena osoba traži pohranu podataka.<br/>(8) Sustav provjerava ispravnost podataka.<br/>(9) Sustav pohranjuje podatke.<br/>(10) Sustav vraća poruku da je pohrana uspješna.<br/>(11) Sustav vraća početnu formu za unos podataka.                                                 
-Alternativni procesi | (1-7) Kao i standardni proces.<br/>(9') Sustav ne pohranjuje podatke.<br/>(10') Sustav vraća poruku pogreške sustava.<br/>(11) Kao i standardni proces.                                                                        
+Alternativni procesi | (1-7) Kao i standardni proces.<br/>(9') Sustav ne pohranjuje podatke.<br/>(10') Sustav vraća poruku pogreške sustava.<br/>(11) Kao i standardni proces.
+
+#### 2.2.2. Skice ekrana uključenih - Unos i izmjena podataka o autobusnim linijama
+
+#### 2.2.3. Dijagram slijeda - Unos i izmjena podataka o autobusnim linijama
+
+#### 2.2.4. Dijagram aktivnosti - Unos i izmjena podataka o autobusnim linijama
+
+#### 2.2.5. Dijagram klasa - Unos i izmjena podataka o autobusnim linijama
+
+### 3.1. Specifikacija slučaja korištenja - Rezervacija i plaćanje karte
+#### 3.3.1. Detaljna specifikacija - Rezervacija i plaćanje karte
+Naziv | Rezervacija i plaćanje karte.                                                                      
+------|------
+Kratki opis | Korisnici aplikacije moraju moći samostalno rezervirati i platiti kartu sa željenog polazišta do željenog odredišta u aplikaciji.                                                                                       
+Sudionici | Korisnici                                                                                  
+Okidači | Korisnik pristupa rezervaciji karte u aplikaciji.                                       
+Preduvjet | Postoje podaci o rezervaciji karte.                                                           
+Stanje nakon uspješnog izvršavanja | Sustav vraća poruku da je rezervacija karte uspješna i šalje podatke o karti na e-mail korisnika koji ju je rezervirao.
+Iznimke | Unos netočnih podataka za plaćanje karticom ili unos neispravnog e-maila.                    
+Stanje nakon iznimke | Karta nije rezervirana i sustav vraća poruku pogreške.                                          
+Standardni proces  | (1) Korisnik odabire rezervaciju karte.<br/>(2) Sustav prikazuje formu za odabir podataka.<br/>(3) Korisnik pretražuje podatke i bira željeno polazište i odredište.<br/>(4) Sustav prikazuje odabrane podatke i cijenu putovanja.<br/>(5) Korisnik odabire plaćanje karte.<br/>(6) Sustav prikazuje formu za unos e-maila i podataka s kartice.<br/>(7) Korisnik upisuje svoj e-mail i podatke s kartice te potvrđuje njihovu ispravnost.<br/>(8) Sustav vraća poruku da je transakcija uspješna, šalje korisniku kartu na e-mail i vraća korisnika na početnu formu za rezervaciju karte.                                                 
+Alternativni procesi | (1-7) Kao i standardni proces.<br/>(8') Sustav vraća poruku pogreške o neuspjeloj transakciji i vraća korisnika na početnu formu za rezervaciju karte. 
+
+#### 2.3.2. Skice ekrana uključenih - Rezervacija i plaćanje karte
+
+#### 2.3.3. Dijagram slijeda - Rezervacija i plaćanje karte
+
+#### 2.3.4. Dijagram aktivnosti - Rezervacija i plaćanje karte
+
+#### 2.3.5. Dijagram klasa - Rezervacija i plaćanje karte
+
+### 2.4. Kompletan dijagram klasa
+
+### 2.5. Kompletan model podataka (ERA dijagram)
+
