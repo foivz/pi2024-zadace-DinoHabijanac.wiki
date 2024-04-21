@@ -12,6 +12,8 @@ Datum: 21/4/2024
 </div>
 
 ## 2.1. Opis slučajeva korištenja
+![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/usecaseVarabus.png)
+1.Dijagram slučajeva korištenja
 
 ### 2.2. Specifikacija slučaja korištenja - Unos i izmjena podataka o autobusnim linijama
 #### 2.2.1. Detaljna specifikacija - Unos i izmjena podataka o autobusnim linijama
@@ -30,10 +32,16 @@ Alternativni procesi | (1-7) Kao i standardni proces.<br/>(9') Sustav ne pohranj
 #### 2.2.2. Skice ekrana uključenih - Unos i izmjena podataka o autobusnim linijama
 
 #### 2.2.3. Dijagram slijeda - Unos i izmjena podataka o autobusnim linijama
+![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosSD.png)
+3. Dijagram slijeda
 
 #### 2.2.4. Dijagram aktivnosti - Unos i izmjena podataka o autobusnim linijama
+![Dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosAD.png)
+4. Dijagram aktivnosti
 
 #### 2.2.5. Dijagram klasa - Unos i izmjena podataka o autobusnim linijama
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/UnosCD.png)
+5. Dijagram klasa
 
 ### 3.1. Specifikacija slučaja korištenja - Rezervacija i plaćanje karte
 #### 3.3.1. Detaljna specifikacija - Rezervacija i plaćanje karte
@@ -52,12 +60,21 @@ Alternativni procesi | (1-7) Kao i standardni proces.<br/>(8') Sustav vraća por
 #### 2.3.2. Skice ekrana uključenih - Rezervacija i plaćanje karte
 
 #### 2.3.3. Dijagram slijeda - Rezervacija i plaćanje karte
+![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaSD.png)
+7. Dijagram slijeda
 
 #### 2.3.4. Dijagram aktivnosti - Rezervacija i plaćanje karte
+![Dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaAD.png)
+8. Dijagram aktivnosti
 
 #### 2.3.5. Dijagram klasa - Rezervacija i plaćanje karte
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/RezervacijaCD.png)
+9. Dijagram klasa
 
 ### 2.4. Kompletan dijagram klasa
+![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/KompletCD.png)
+10. Kompletan dijagram klasa
 
 ### 2.5. Kompletan model podataka (ERA dijagram)
-
+![Kompletan model podataka](https://github.com/foivz/pi2024-zadace-DinoHabijanac/blob/master/Documentation/ERD.png)
+11. Kompletan model podataka
